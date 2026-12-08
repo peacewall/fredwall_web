@@ -59,7 +59,7 @@ body.landing{ overflow-x: hidden; }
 .lstats{
   list-style: none; margin: 2rem 0 0; padding: 1rem 1.2rem;
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem 1.4rem;
-  border-radius: 20px; width: min(760px, 100%);
+  border-radius: 20px; width: min(920px, 100%);
 }
 .lstats li{ display: flex; flex-direction: column; align-items: center; min-width: 0; }
 .lstats strong{
@@ -71,7 +71,6 @@ body.landing{ overflow-x: hidden; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .lstats span{ color: var(--muted); font-size: .88rem; text-align: center; }
-.lstats__note{ margin: .55rem 0 0; color: rgba(255,255,255,.45); font-size: .78rem; }
 
 /* ===== Sections ===== */
 .lsec{

@@ -138,6 +138,7 @@ body.projects .nav-wrap{
 
 .pr-card{
   position: relative;
+  scroll-margin-top: calc(var(--nav-h) + 1.5rem);
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.10);

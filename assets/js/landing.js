@@ -15,15 +15,21 @@
     return Math.round(n).toLocaleString("en");
   };
   const pick = (obj, path) => path.split(".").reduce((o, k) => (o == null ? o : o[k]), obj);
+  const wholeNumber = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  const formats = {
+    milestone: (value) => wholeNumber.format(value) + "+",
+    estimate: (value) => "≈" + short(value)
+  };
 
   const countUp = (el, target) => {
-    if (reduceMotion || !hasIO) { el.textContent = short(target); return; }
+    const format = formats[el.dataset.format] || short;
+    if (reduceMotion || !hasIO) { el.textContent = format(target); return; }
     const run = () => {
       const t0 = performance.now(), dur = 1100;
       const step = (now) => {
         const p = Math.min(1, (now - t0) / dur);
-        el.textContent = short(target * (1 - Math.pow(1 - p, 3)));
-        if (p < 1) requestAnimationFrame(step); else el.textContent = short(target);
+        el.textContent = format(target * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);
     };
@@ -33,7 +39,7 @@
     io.observe(el);
   };
 
-  fetch("/assets/data/stats.json", { cache: "no-cache" })
+  fetch("/assets/data/stats.json?v=20261208", { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : null))
     .then((stats) => {
       if (!stats) return;
@@ -41,11 +47,6 @@
         const v = Number(pick(stats, el.dataset.stat));
         if (Number.isFinite(v) && v > 0) countUp(el, v);
       });
-      const d = stats.updated && new Date(stats.updated + "T12:00:00");
-      if (d && !isNaN(d)) {
-        const txt = d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-        document.querySelectorAll("[data-stat-date]").forEach((el) => { el.textContent = txt; });
-      }
     })
     .catch(() => { /* the numbers written into the page stay */ });
 

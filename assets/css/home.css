@@ -295,6 +295,22 @@ body.home-page{
   }
 }
 
+@media (max-width: 30rem){
+  .nav__links{
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 0;
+  }
+  .nav__links a{
+    display: grid;
+    place-items: center;
+    min-height: 2.75rem;
+    padding: .4rem .3rem;
+    font-size: .9rem;
+    letter-spacing: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce){
   html{
     scroll-behavior: auto;
