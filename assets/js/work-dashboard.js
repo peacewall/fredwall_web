@@ -1,24 +1,30 @@
 // Sidebar toggle on mobile + ring progress animation
 
-const burger = document.getElementById("burger");
+const profileToggle = document.getElementById("profile-toggle");
 const sidebar = document.getElementById("sidebar");
 
-if (burger && sidebar) {
-  burger.addEventListener("click", () => {
-    const open = sidebar.classList.toggle("is-open");
-    burger.setAttribute("aria-expanded", open ? "true" : "false");
+if (profileToggle && sidebar) {
+  profileToggle.hidden = false;
+  profileToggle.addEventListener("click", () => {
+    const expanded = profileToggle.getAttribute("aria-expanded") === "true";
+    profileToggle.setAttribute("aria-expanded", String(!expanded));
   });
 
-  // Close sidebar when tapping outside (mobile)
-  document.addEventListener("click", (e) => {
-    if (!sidebar.classList.contains("is-open")) return;
-    const clickedBurger = burger.contains(e.target);
-    const clickedSidebar = sidebar.contains(e.target);
-    if (!clickedBurger && !clickedSidebar) {
-      sidebar.classList.remove("is-open");
-      burger.setAttribute("aria-expanded", "false");
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && profileToggle.getClientRects().length &&
+        profileToggle.getAttribute("aria-expanded") === "true" &&
+        (event.target === profileToggle || sidebar.contains(event.target))) {
+      profileToggle.setAttribute("aria-expanded", "false");
+      profileToggle.focus();
     }
   });
+
+  // The skills section used to sit in the main column. Keep its bookmark usable on mobile.
+  const revealSkills = () => {
+    if (location.hash === "#skills") profileToggle.setAttribute("aria-expanded", "true");
+  };
+  revealSkills();
+  window.addEventListener("hashchange", revealSkills);
 }
 
 const rings = Array.from(document.querySelectorAll(".ring"));

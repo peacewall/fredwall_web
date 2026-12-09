@@ -6,10 +6,10 @@
   <meta name="description" content="Håvard Fredwall’s electronics consulting, embedded systems work and engineering projects in Oslo." />
   <title>Engineering · Fredwalls</title>
   <link rel="stylesheet" href="/assets/css/home.css?v=20261208" />
-  <link rel="stylesheet" href="/assets/css/work-dashboard.css?v=20261208" />
+  <link rel="stylesheet" href="/assets/css/work-dashboard.css?v=20261209" />
 </head>
 
-<body class="engineering">
+<body>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Primary">
       <div class="nav__links">
@@ -21,223 +21,371 @@
     </nav>
   </header>
 
-  <main class="portfolio">
-    <header class="eng-hero hero">
-      <h1>Engineering</h1>
-      <div class="eng-hero__stage">
-        <div class="eng-hero__intro">
-          <p class="eng-hero__byline">Håvard Fredwall <span>·</span> Oslo, Norway</p>
-          <p class="eng-hero__lead">I design circuit boards and write the firmware that runs on them.</p>
-          <p class="eng-hero__body">I work full time at Voltina and consult for Endor. Depending on the project, I also model the enclosure, build the user interface or test the first board on the bench.</p>
+  <div class="layout">
+    <button class="profile-toggle" id="profile-toggle" type="button" aria-controls="sidebar" aria-expanded="false" hidden>Profile &amp; skills <span class="toggle-mark" aria-hidden="true"></span></button>
+    <aside class="sidebar" id="sidebar" aria-label="Profile and skills">
+      <div class="sidebar__top">
+        <div class="sidebar__avatarWrap">
+          <img class="sidebar__avatar" src="/assets/img/profile/avatar.webp" alt="Håvard Fredwall" width="92" height="92" decoding="async">
+          <span class="sidebar__statusDot" aria-hidden="true"></span>
         </div>
-        <img class="eng-hero__portrait" src="/assets/img/profile/lectern.webp" alt="Håvard Fredwall speaking at a lectern" width="960" height="903" fetchpriority="high" loading="eager" decoding="async">
-      </div>
-      <nav class="eng-nav" aria-label="On this page">
-        <a href="#work">Work experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills &amp; tools</a>
-      </nav>
-    </header>
 
-    <section class="portfolio-section" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><h2 id="work-title">Work experience</h2></div>
-      <div class="experience">
-        <details class="job" open>
-          <summary>
-            <span class="job__company">Endor</span>
-            <span class="job__role">Consulting electronics engineer</span>
-            <span class="job__date">Ongoing</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>I work with the Endor team on the electronics for a wrist-worn prototype. I select components, design the schematics and lay out the circuit boards. I also prepare the files we use to build and test each revision.</p>
-          </div>
-        </details>
-        <details class="job" open>
-          <summary>
-            <span class="job__company">Voltina</span>
-            <span class="job__role">Electrical &amp; Embedded Software Engineer</span>
-            <span class="job__date">Mar 2025 – present</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>I lead embedded development in Zephyr, plus 3D modeling and graphic design. We are building a Field Programmable Hub for the military to make power distribution easier for soldiers in the field. I mainly code in Embedded C, and I integrate it with a web UI (HTML/CSS/JS).</p>
-            <img src="/assets/img/work/voltina.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">MedStorm</span>
-            <span class="job__role">Hardware Developer</span>
-            <span class="job__date">Mar 2022 – Mar 2024</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>At MedStorm, I worked as a hardware developer and built the PainSensor, a connectivity box, and several test kits. I used Target3001, Eagle, KiCad, and Fusion 360. Three of the five products I worked on reached the market before I changed jobs in 2024. I also worked with CE and MDR regulations and wrote technical documentation for medical-grade requirements. In addition, I did a lot of vector design (mostly Inkscape/Adobe) for labels, datasheet figures, and similar content.</p>
-            <img src="/assets/img/work/medstorm.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">Orbit (NTNU)</span>
-            <span class="job__role">Hardware Engineer &amp; Mentor</span>
-            <span class="job__date">Aug 2024 – present</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>I design the onboard computer and a high-speed FPGA system for BioSat, a CubeSat that will bring a plant to space (Altium, PCB, and schematic design). After 1.5 years in Orbit, I stepped down from the builder role after we sent the BioSat PCB to production. I now support the team as a mentor.</p>
-            <img src="/assets/img/work/orbit.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">KRIK</span>
-            <span class="job__role">Event Organizer</span>
-            <span class="job__date">Jan 2023 – present</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>KRIK has a special place in my heart. In 2025, I had my 10-year anniversary at some of their camps. In recent years, I have focused more on organizing than leading on the ground. I plan and coordinate large camps for 1000+ participants each year in a cross-functional team. It is very rewarding, but also time-consuming.</p>
-            <img src="/assets/img/work/krik.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">Vulkaza</span>
-            <span class="job__role">Internship</span>
-            <span class="job__date">Jun – Aug 2022</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>I worked at Vulkaza as a software development intern. My main task was building a Python API that let customers customize 3D Blender models through a web interface. User inputs would change the model parameters in the background, and the model could be exported for 3D printing. I also learned 3D modeling in Fusion 360 and Blender.</p>
-            <img src="/assets/img/work/vulkaza.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">Gaitline</span>
-            <span class="job__role">Biomedical Research Project</span>
-            <span class="job__date">Sep 2022 – Jun 2023</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>What happens when you lose your balance? This is what Gaitline wanted to understand. We built a pneumatic measurement board that moves when you step on it and performs laser Doppler measurements in the heel at the moment you lose balance. We built everything with a custom PCB, a load cell, an Arduino, a few other dev kits, and a pneumatic arm that moved the board. Later, I guided one bachelor group and one master group on the project. Teaching others already in my second year was a great experience.</p>
-            <img src="/assets/img/work/biomed.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
-        <details class="job">
-          <summary>
-            <span class="job__company">Kristelig Gymnasium</span>
-            <span class="job__role">Substitute Teacher</span>
-            <span class="job__date">Sep 2021 – Jun 2024</span>
-            <span class="disclosure" aria-hidden="true"></span>
-          </summary>
-          <div class="job__body">
-            <p>I taught at KG for three years, and I really enjoyed coming back as an engineering student. It was fun to answer the "why" questions that nobody managed to explain to me when I took the same classes. I taught Math (R1, R2), Python, Physics (F1, F2), and Biology (B1, B2). It was a real joy to give “aha” moments to students who truly wanted to learn.</p>
-            <img src="/assets/img/work/kg.png" alt="" width="64" height="48" loading="lazy">
-          </div>
-        </details>
+        <div class="sidebar__name">Håvard Fredwall</div>
+        <div class="sidebar__tag">Electrical &amp; Embedded Software Engineer</div>
       </div>
-    </section>
 
-    <section class="portfolio-section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Projects</h2>
-        <a class="section-link" href="/pages/projects.html">All projects <span aria-hidden="true">↗</span></a>
+      <div class="sidebar__section">
+        <div class="sidebar__kv">
+          <div class="kv__row"><span>Residence:</span><span class="kv__val">Norway</span></div>
+          <div class="kv__row"><span>City:</span><span class="kv__val">Oslo</span></div>
+          <div class="kv__row"><span>Age:</span><span class="kv__val">24</span></div>
+        </div>
       </div>
-      <div class="project-grid">
-        <a class="project" href="/pages/projects.html#arc142-pcb">
-          <img src="/assets/img/home/p-pcb.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>PCB design</strong><span>ARC142</span></span>
+
+      <div class="sidebar__section">
+        <div class="sidebar__sectionTitle">Languages</div>
+
+        <div class="rings">
+          <div class="ring" data-pct="100">
+            <svg viewBox="0 0 36 36" class="ring__svg" aria-hidden="true">
+              <path class="ring__bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="ring__fg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+            <div class="ring__pct">100%</div>
+            <div class="ring__label">Norwegian</div>
+          </div>
+
+          <div class="ring" data-pct="95">
+            <svg viewBox="0 0 36 36" class="ring__svg" aria-hidden="true">
+              <path class="ring__bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="ring__fg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+            <div class="ring__pct">95%</div>
+            <div class="ring__label">English</div>
+          </div>
+
+          <div class="ring" data-pct="40">
+            <svg viewBox="0 0 36 36" class="ring__svg" aria-hidden="true">
+              <path class="ring__bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="ring__fg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+            <div class="ring__pct">40%</div>
+            <div class="ring__label">German</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar__section" id="skills">
+        <div class="sidebar__sectionTitle">Core Skills</div>
+
+        <div class="bars">
+          <div class="bar">
+            <div class="bar__row"><span>Electrical Engineering / PCB</span><span>90%</span></div>
+            <div class="bar__track"><div class="bar__fill" style="width:90%"></div></div>
+          </div>
+
+          <div class="bar">
+            <div class="bar__row"><span>3D Modeling</span><span>90%</span></div>
+            <div class="bar__track"><div class="bar__fill" style="width:90%"></div></div>
+          </div>
+
+          <div class="bar">
+            <div class="bar__row"><span>Embedded C (Zephyr)</span><span>70%</span></div>
+            <div class="bar__track"><div class="bar__fill" style="width:70%"></div></div>
+          </div>
+
+          <div class="bar">
+            <div class="bar__row"><span>Graphic Design</span><span>75%</span></div>
+            <div class="bar__track"><div class="bar__fill" style="width:75%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar__section">
+        <div class="sidebar__sectionTitle">Toolbox</div>
+        <ul class="checks">
+          <li>Altium · KiCad · Eagle · Target3001</li>
+          <li>Fusion 360 · Blender · Rapid prototyping</li>
+          <li>Photoshop · Canva · Vector design (Inkscape)</li>
+          <li>Embedded C · C · Python · HTML · CSS · JavaScript · Verilog · VHDL</li>
+          <li>3D printing: Prusa · Bambu · Creality · Cura</li>
+          <li>Zephyr · FreeRTOS · STM32</li>
+          <li>Linux · Git · GitHub</li>
+        </ul>
+      </div>
+
+      <div class="sidebar__bottom">
+        <a class="iconbtn" href="https://www.linkedin.com/in/h%C3%A5vard-fredwall-548137234/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <img src="/assets/img/icons/linkedin.webp" alt="" loading="lazy" decoding="async">
         </a>
-        <a class="project" href="/pages/projects.html#fph462">
-          <img src="/assets/img/home/p-fph462.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>System and 3D design</strong><span>FPH462 at Voltina</span></span>
+        <a class="iconbtn" href="https://www.instagram.com/_fredwalls" target="_blank" rel="noreferrer" aria-label="Instagram">
+          <img src="/assets/img/icons/instagram.webp" alt="" loading="lazy" decoding="async">
         </a>
-        <a class="project" href="/pages/projects.html#painsensor">
-          <img src="/assets/img/home/p-painsensor.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>Medical hardware</strong><span>PainSensor at MedStorm</span></span>
-        </a>
-        <a class="project" href="/pages/projects.html#trimaran">
-          <img src="/assets/img/home/p-trimaran.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>Autonomous trimaran</strong><span>Bachelor project</span></span>
-        </a>
-        <a class="project" href="/pages/projects.html#smartwatch">
-          <img src="/assets/img/home/p-smartwatch.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>Smartwatch</strong><span>Personal prototype</span></span>
-        </a>
-        <a class="project" href="/pages/projects.html#energy-harvesting">
-          <img src="/assets/img/home/p-energy.webp" alt="" width="640" height="400" loading="lazy">
-          <span class="project__caption"><strong>Energy harvesting</strong><span>Circuit design</span></span>
+        <a class="iconbtn" href="https://github.com/peacewall" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <img src="/assets/img/icons/github.webp" alt="" loading="lazy" decoding="async">
         </a>
       </div>
-    </section>
+      <a class="sidebar__email" href="mailto:h@fredwalls.no">h@fredwalls.no</a>
+    </aside>
 
-    <section class="portfolio-section" id="education" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title">Education</h2></div>
-      <ul class="education-list">
-        <li class="school">
-          <p class="school__date">Aug 2024 – present</p>
-          <div>
-            <h3>NTNU</h3>
-            <p class="school__degree">MS Electrical Engineering (Embedded Systems)</p>
-            <p class="school__body">I am taking my master’s degree at NTNU. I have a B average while prioritizing work, volunteering in Orbit and KRIK, and playing professional beach volleyball with around 60 travel days each semester.</p>
-          </div>
-        </li>
-        <li class="school">
-          <p class="school__date">Aug 2021 – Jun 2024</p>
-          <div>
-            <h3>OsloMet</h3>
-            <p class="school__degree">BA Electrical Engineering</p>
-            <p class="school__body">At OsloMet, I finished with an A average while working and pursuing volleyball professionally on the side.</p>
-          </div>
-        </li>
-        <li class="school">
-          <p class="school__date">Aug 2020 – Jun 2021</p>
-          <div>
-            <h3>Hedmarktoppen Folkehøyskole</h3>
-          </div>
-        </li>
-        <li class="school">
-          <p class="school__date">Aug 2017 – Jun 2020</p>
-          <div>
-            <h3>Kristelig Gymnasium</h3>
-          </div>
-        </li>
-      </ul>
-    </section>
+    <!-- MAIN CONTENT -->
+    <main class="main">
+      <!-- HERO BANNER -->
+      <section class="hero">
+        <video class="hero__bg" muted loop playsinline preload="none" poster="/assets/img/home/bg-poster.jpg" data-bg-video aria-hidden="true">
+          <source src="/assets/video/bg.mp4" type="video/mp4" media="(min-width: 52rem) and (prefers-reduced-motion: no-preference)" />
+        </video>
+        <div class="hero__overlay" aria-hidden="true"></div>
 
-    <section class="portfolio-section" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading"><h2 id="skills-title">Skills &amp; tools</h2></div>
-      <dl class="skills-grid">
-        <div><dt>PCB design</dt><dd>Altium, KiCad, Eagle and Target3001</dd></div>
-        <div><dt>Embedded systems</dt><dd>Embedded C, Zephyr, FreeRTOS and STM32</dd></div>
-        <div><dt>3D modelling &amp; prototyping</dt><dd>Fusion 360, Blender, Cura, Prusa, Bambu and Creality printers</dd></div>
-        <div><dt>Graphic design</dt><dd>Photoshop, Inkscape and Canva</dd></div>
-        <div><dt>Software &amp; digital design</dt><dd>C, Python, HTML, CSS, JavaScript, Verilog and VHDL</dd></div>
-        <div><dt>Development tools</dt><dd>Linux, Git and GitHub</dd></div>
-      </dl>
-      <details class="profile-details">
-        <summary>Profile &amp; languages <span class="disclosure" aria-hidden="true"></span></summary>
-        <dl>
-          <div><dt>Profile</dt><dd>Electrical &amp; embedded software engineer, age 24, based in Oslo, Norway.</dd></div>
-          <div><dt>Languages</dt><dd>Norwegian 100%, English 95%, German 40%.</dd></div>
-          <div><dt>Self-assessed skills</dt><dd>Electronics and PCB design 90%, 3D modelling 90%, embedded C with Zephyr 70%, graphic design 75%.</dd></div>
-        </dl>
-      </details>
-    </section>
-  </main>
+        <div class="hero__content">
+          <h1 class="hero__title">Engineering</h1>
+          <p class="hero__sub">
+            I design circuit boards and write the firmware that runs on them. I work full time at Voltina and consult for Endor.
+          </p>
+          <nav class="section-links" aria-label="On this page">
+            <a href="#work">Work experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+          </nav>
+        </div>
 
-  <footer class="eng-footer">
-    <span>Håvard Fredwall</span>
-    <nav aria-label="Profile links">
-      <a href="mailto:h@fredwalls.no">Email</a>
-      <a href="https://www.linkedin.com/in/h%C3%A5vard-fredwall-548137234/">LinkedIn</a>
-      <a href="https://github.com/peacewall">GitHub</a>
-      <a href="https://www.instagram.com/_fredwalls">Instagram</a>
-    </nav>
-  </footer>
+        <div class="hero__image">
+          <img src="/assets/img/profile/lectern.webp" alt="Håvard Fredwall speaking at a lectern" width="960" height="903" fetchpriority="high" decoding="async">
+        </div>
+      </section>
+
+      <!-- STATS ROW -->
+      <section class="stats" aria-label="Engineering specialities">
+        <div class="stat">
+          <div class="stat__num">Electrical Engineer</div>
+          <div class="stat__label">PCB, hardware, and system design</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">3D</div>
+          <div class="stat__label">Modeling &amp; CAD</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">Embedded Programming</div>
+          <div class="stat__label">Zephyr · STM32</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">Graphic &amp; Web Design</div>
+          <div class="stat__label">Visual identity, layout, and web interfaces</div>
+        </div>
+      </section>
+
+      <!-- WORK EXPERIENCE -->
+      <section class="section" id="work" aria-labelledby="work-title">
+        <h2 class="section__title" id="work-title">Work experience</h2>
+        <div class="cards job-grid">
+          <details class="card job" open>
+            <summary class="job__summary">
+              <span class="job__info">
+                <span class="card__heading">Endor</span>
+                <span class="card__meta">Consulting electronics engineer</span>
+                <span class="card__date">Ongoing</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">I work with the Endor team on the electronics for a wrist-worn prototype. I select components, design the schematics and lay out the circuit boards. I also prepare the files we use to build and test each revision.</p>
+          </details>
+          <details class="card job" open>
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/voltina.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">Voltina</span>
+                <span class="card__meta">Electrical &amp; Embedded Software Engineer</span>
+                <span class="card__date">Mar 2025 – present</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">I lead embedded development in Zephyr, plus 3D modeling and graphic design. We are building a Field Programmable Hub for the military to make power distribution easier for soldiers in the field. I mainly code in Embedded C, and I integrate it with a web UI (HTML/CSS/JS).</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/medstorm.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">MedStorm</span>
+                <span class="card__meta">Hardware Developer</span>
+                <span class="card__date">Mar 2022 – Mar 2024</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">At MedStorm, I worked as a hardware developer and built the PainSensor, a connectivity box, and several test kits. I used Target3001, Eagle, KiCad, and Fusion 360. Three of the five products I worked on reached the market before I changed jobs in 2024. I also worked with CE and MDR regulations and wrote technical documentation for medical-grade requirements. In addition, I did a lot of vector design (mostly Inkscape/Adobe) for labels, datasheet figures, and similar content.</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/orbit.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">Orbit (NTNU)</span>
+                <span class="card__meta">Hardware Engineer &amp; Mentor</span>
+                <span class="card__date">Aug 2024 – present</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">I design the onboard computer and a high-speed FPGA system for BioSat, a CubeSat that will bring a plant to space (Altium, PCB, and schematic design). After 1.5 years in Orbit, I stepped down from the builder role after we sent the BioSat PCB to production. I now support the team as a mentor.</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/krik.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">KRIK</span>
+                <span class="card__meta">Event Organizer</span>
+                <span class="card__date">Jan 2023 – present</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">KRIK has a special place in my heart. In 2025, I had my 10-year anniversary at some of their camps. In recent years, I have focused more on organizing than leading on the ground. I plan and coordinate large camps for 1000+ participants each year in a cross-functional team. It is very rewarding, but also time-consuming.</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/vulkaza.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">Vulkaza</span>
+                <span class="card__meta">Internship</span>
+                <span class="card__date">Jun – Aug 2022</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">I worked at Vulkaza as a software development intern. My main task was building a Python API that let customers customize 3D Blender models through a web interface. User inputs would change the model parameters in the background, and the model could be exported for 3D printing. I also learned 3D modeling in Fusion 360 and Blender.</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/biomed.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">Gaitline</span>
+                <span class="card__meta">Biomedical Research Project</span>
+                <span class="card__date">Sep 2022 – Jun 2023</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">What happens when you lose your balance? This is what Gaitline wanted to understand. We built a pneumatic measurement board that moves when you step on it and performs laser Doppler measurements in the heel at the moment you lose balance. We built everything with a custom PCB, a load cell, an Arduino, a few other dev kits, and a pneumatic arm that moved the board. Later, I guided one bachelor group and one master group on the project. Teaching others already in my second year was a great experience.</p>
+          </details>
+          <details class="card job">
+            <summary class="job__summary">
+              <img class="card__logo" src="/assets/img/work/kg.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+              <span class="job__info">
+                <span class="card__heading">Kristelig Gymnasium</span>
+                <span class="card__meta">Substitute Teacher</span>
+                <span class="card__date">Sep 2021 – Jun 2024</span>
+              </span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="card__text">I taught at KG for three years, and I really enjoyed coming back as an engineering student. It was fun to answer the "why" questions that nobody managed to explain to me when I took the same classes. I taught Math (R1, R2), Python, Physics (F1, F2), and Biology (B1, B2). It was a real joy to give “aha” moments to students who truly wanted to learn.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 class="section__title" id="projects-title">Projects</h2>
+          <a class="all-projects" href="/pages/projects.html">All projects <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="eng-tiles">
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-pcb.webp" alt="" width="640" height="639" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>PCB design</strong><span>ARC142</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">At Voltina I designed the circuit board inside the ARC142 cable. The challenge was fitting the electronics into the small space available.</p>
+          </details>
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-fph462.webp" alt="" width="640" height="427" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>System and 3D design</strong><span>FPH462 at Voltina</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">I modelled the FPH462 assembly and designed its aluminium enclosure in Fusion 360. Having the whole assembly in one model let me check how the parts fitted together.</p>
+          </details>
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-painsensor.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>Medical hardware</strong><span>PainSensor at MedStorm</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">At MedStorm I designed the PainSensor’s circuit board and enclosure. I also worked on a connectivity box used in hospitals and on hardware to test the devices.</p>
+          </details>
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-trimaran.webp" alt="" width="640" height="595" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>Autonomous trimaran</strong><span>Bachelor project</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">For my bachelor’s project, our team built an autonomous trimaran for ocean surveying with Kongsberg. I co-led the team and worked on the 3D model, wave-energy harvesting and power electronics.</p>
+          </details>
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-smartwatch.webp" alt="" width="640" height="564" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>Smartwatch</strong><span>Personal prototype</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">I built a smartwatch prototype as a personal project and got the hardware and firmware working together. If I built it again, I’d start with a more efficient microcontroller and a custom battery.</p>
+          </details>
+          <details class="eng-project">
+            <summary class="eng-tile">
+              <img src="/assets/img/home/p-energy.webp" alt="" width="640" height="469" loading="lazy" decoding="async">
+              <span class="eng-tile__label"><strong>Energy harvesting</strong><span>Circuit design</span></span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </summary>
+            <p class="eng-project__description">I designed the power circuit for a wave-energy unit. It converts the generator’s output to DC and regulates the voltage for the electronics that use it.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 class="section__title" id="education-title">Education</h2>
+
+        <div class="cards cards--edu">
+          <article class="card">
+            <div class="card__top">
+              <img class="card__logo" src="/assets/img/icons/ntnu.png" alt="NTNU logo">
+              <div>
+                <div class="card__heading">NTNU</div>
+                <div class="card__meta">MS Electrical Engineering (Embedded Systems)</div>
+              </div>
+            </div>
+
+            <p class="sidebar__tag">
+              Aug 2024 – present
+            </p>
+            <div class="card__text">
+              I am taking my master’s degree at NTNU. I have a B average while prioritizing work, volunteering in Orbit and KRIK, and playing professional beach volleyball with around 60 travel days each semester.
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__heading">OsloMet</div>
+            <div class="card__meta">BA Electrical Engineering</div>
+            <p class="sidebar__tag">
+              Aug 2021 – Jun 2024
+            </p>
+            <div class="card__text">
+              At OsloMet, I finished with an A average while working and pursuing volleyball professionally on the side.
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__heading">Hedmarktoppen Folkehøyskole</div>
+            <p class="sidebar__tag">
+              Aug 2020 – Jun 2021
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__heading">Kristelig Gymnasium</div>
+            <p class="sidebar__tag">
+              Aug 2017 – Jun 2020
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
   <script defer src="/assets/js/site.js"></script>
+  <script defer src="/assets/js/work-dashboard.js?v=20261209"></script>
 </body>
 </html>
