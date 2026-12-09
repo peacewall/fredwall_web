@@ -1,13 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fredwalls</title>
-  <meta http-equiv="refresh" content="0; url=/#contact" />
-  <link rel="canonical" href="https://fredwalls.no/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Håvard Fredwall</title>
+  <meta name="description" content="Contact Håvard Fredwall about engineering, film production and beach volleyball.">
+  <link rel="canonical" href="https://fredwalls.no/pages/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact · Håvard Fredwall">
+  <meta property="og:description" content="Contact Håvard Fredwall about engineering, film production and beach volleyball.">
+  <meta property="og:url" content="https://fredwalls.no/pages/contact.html">
+  <meta property="og:image" content="https://fredwalls.no/assets/img/og.jpg">
+  <link rel="stylesheet" href="/assets/css/home.css?v=20261209-4">
+  <link rel="stylesheet" href="/assets/css/contact.css?v=20261209-4">
 </head>
-<body>
-  <p><a href="/#contact">Contact is on the front page now.</a></p>
+<body class="paper contact-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="/" aria-label="Fredwalls home"><img src="/assets/img/work/fredwalls.webp" alt="" width="108" height="25"></a>
+      <div class="nav__links">
+        <a href="/">Home</a>
+        <a href="/pages/work-education.html">Engineering</a>
+        <a href="/pages/volleyball.html">Volleyball</a>
+        <a href="/pages/content.html">Content</a>
+        <a href="/pages/contact.html" class="active" aria-current="page">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main class="contact-main shell" id="main">
+    <div class="contact-intro">
+      <h1>Contact</h1>
+      <p>For engineering projects, film collaborations or beach volleyball enquiries, send me a message.</p>
+      <a class="contact-email" href="mailto:h@fredwalls.no">h@fredwalls.no</a>
+      <div class="contact-socials" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/in/h%C3%A5vard-fredwall-548137234/">LinkedIn</a>
+        <a href="https://www.instagram.com/_fredwalls/">Instagram</a>
+        <a href="https://www.tiktok.com/@_fredwalls">TikTok</a>
+      </div>
+      <div class="contact-photo"><img src="/assets/img/home/desk.webp" width="900" height="1000" alt="Håvard at his desk" loading="lazy" decoding="async"></div>
+    </div>
+    <form id="contactForm" class="contact-form" action="https://formspree.io/f/mpqaypkz" method="post" aria-labelledby="form-title">
+      <h2 id="form-title">Send a message</h2>
+      <label for="sender-name">Name</label>
+      <input id="sender-name" name="name" type="text" required autocomplete="name">
+      <label for="sender-email">Email address</label>
+      <input id="sender-email" name="email" type="email" required autocomplete="email">
+      <label for="sender-message">Message</label>
+      <textarea id="sender-message" name="message" rows="5" required></textarea>
+      <input type="hidden" name="_subject" value="New message from fredwalls.no">
+      <button class="solid-link" type="submit">Send message <span aria-hidden="true">↗</span></button>
+      <p id="contactStatus" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script defer src="/assets/js/contact.js?v=20261209-4"></script>
 </body>
 </html>

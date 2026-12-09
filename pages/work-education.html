@@ -5,18 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Håvard Fredwall’s electronics consulting, embedded systems work and engineering projects in Oslo." />
   <title>Engineering · Fredwalls</title>
-  <link rel="stylesheet" href="/assets/css/home.css?v=20261208" />
-  <link rel="stylesheet" href="/assets/css/work-dashboard.css?v=20261209-3" />
+  <link rel="stylesheet" href="/assets/css/home.css?v=20261209-4" />
+  <link rel="stylesheet" href="/assets/css/work-dashboard.css?v=20261209-4" />
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="/" aria-label="Fredwalls home"><img src="/assets/img/work/fredwalls.webp" alt="" width="108" height="25"></a>
       <div class="nav__links">
         <a href="/">Home</a>
-        <a href="/pages/work-education.html" data-also="/pages/projects.html">Engineering</a>
+        <a href="/pages/work-education.html" class="active" aria-current="page">Engineering</a>
         <a href="/pages/volleyball.html">Volleyball</a>
-        <a href="/#contact">Contact</a>
+        <a href="/pages/content.html">Content</a>
+        <a href="/pages/contact.html">Contact</a>
       </div>
     </nav>
   </header>
@@ -129,16 +132,11 @@
     </aside>
 
     <!-- MAIN CONTENT -->
-    <main class="main">
+    <main class="main" id="main">
       <!-- HERO BANNER -->
-      <section class="hero">
-        <video class="hero__bg" muted loop playsinline preload="none" poster="/assets/img/home/bg-poster.jpg" data-bg-video aria-hidden="true">
-          <source src="/assets/video/bg.mp4" type="video/mp4" media="(min-width: 52rem) and (prefers-reduced-motion: no-preference)" />
-        </video>
-        <div class="hero__overlay" aria-hidden="true"></div>
-
+      <section class="hero" aria-labelledby="engineering-title">
+        <h1 class="hero__title" id="engineering-title">Engineering</h1>
         <div class="hero__content">
-          <h1 class="hero__title">Engineering</h1>
           <p class="hero__sub">
             I design circuit boards and write firmware full time at Voltina. I also run Fredwalls, my media and engineering consultancy.
           </p>
@@ -213,7 +211,7 @@
                 </div>
                 <div>
                   <dt>Red Bull</dt>
-                  <dd>I joined the team for shoots and events and appeared in <a href="https://www.instagram.com/p/DgXyyy9NJLL/">a video based on Red Bull’s idea</a>.</dd>
+                  <dd>We’ve filmed a few videos with Red Bull and joined them at events. We get together when there’s something fun to shoot, like <a href="https://www.instagram.com/p/DgXyyy9NJLL/">this idea from their team</a>.</dd>
                 </div>
               </dl>
             </details>
@@ -227,10 +225,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/medstorm.png" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">MedStorm</span>
-                  <span class="card__meta">Hardware Developer</span>
+                  <span class="job__identity">
+                    <span class="card__heading">MedStorm</span>
+                    <span class="card__meta">Hardware Developer</span>
+                  </span>
+                  <span class="job__excerpt">Designed the PainSensor circuit boards and 3D-modelled the enclosures. Built test kits and a hospital connectivity box.</span>
                 </span>
-                <span class="card__date">Mar 2022 – Mar 2024</span>
+                <span class="job__tenure"><strong>2 years</strong><span class="card__date">Mar 2022 – Mar 2024</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">At MedStorm, I worked as a hardware developer and built the PainSensor, a connectivity box, and several test kits. I used Target3001, Eagle, KiCad, and Fusion 360. Three of the five products I worked on reached the market before I changed jobs in 2024. I also worked with CE and MDR regulations and wrote technical documentation for medical-grade requirements. In addition, I did a lot of vector design (mostly Inkscape/Adobe) for labels, datasheet figures, and similar content.</p>
@@ -239,10 +240,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/orbit.png" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">Orbit (NTNU)</span>
-                  <span class="card__meta">Hardware Engineer &amp; Mentor</span>
+                  <span class="job__identity">
+                    <span class="card__heading">Orbit (NTNU)</span>
+                    <span class="card__meta">Hardware Engineer &amp; Mentor</span>
+                  </span>
+                  <span class="job__excerpt">Designed BioSat’s onboard computer and FPGA board in Altium, then mentored the team through the next stage.</span>
                 </span>
-                <span class="card__date">Aug 2024 – 2026</span>
+                <span class="job__tenure"><strong>2 years</strong><span class="card__date">Aug 2024 – Aug 2026</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">I designed the onboard computer and a high-speed FPGA system for BioSat, a CubeSat designed to carry a plant into space. I used Altium for the schematics and PCB layout. After a year and a half, we sent the board to production and I stayed on as a mentor.</p>
@@ -251,10 +255,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/vulkaza.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">Vulkaza</span>
-                  <span class="card__meta">Internship</span>
+                  <span class="job__identity">
+                    <span class="card__heading">Vulkaza</span>
+                    <span class="card__meta">Internship</span>
+                  </span>
+                  <span class="job__excerpt">Built a Python API so customers could customise a Blender model in their browser and export it for 3D printing.</span>
                 </span>
-                <span class="card__date">Jun – Aug 2022</span>
+                <span class="job__tenure"><strong>2 months</strong><span class="card__date">Jun – Aug 2022</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">I worked at Vulkaza as a software development intern. My main task was building a Python API that let customers customize 3D Blender models through a web interface. User inputs would change the model parameters in the background, and the model could be exported for 3D printing. I also learned 3D modeling in Fusion 360 and Blender.</p>
@@ -263,10 +270,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/biomed.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">Gaitline</span>
-                  <span class="card__meta">Biomedical Research Project</span>
+                  <span class="job__identity">
+                    <span class="card__heading">Gaitline</span>
+                    <span class="card__meta">Biomedical Research Project</span>
+                  </span>
+                  <span class="job__excerpt">Built a pneumatic test platform and custom electronics to measure what happens in the heel when someone loses balance.</span>
                 </span>
-                <span class="card__date">Sep 2022 – Jun 2023</span>
+                <span class="job__tenure"><strong>9 months</strong><span class="card__date">Sep 2022 – Jun 2023</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">What happens when you lose your balance? This is what Gaitline wanted to understand. We built a pneumatic measurement board that moves when you step on it and performs laser Doppler measurements in the heel at the moment you lose balance. We built everything with a custom PCB, a load cell, an Arduino, a few other dev kits, and a pneumatic arm that moved the board. Later, I guided one bachelor group and one master group on the project. Teaching others already in my second year was a great experience.</p>
@@ -275,10 +285,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/krik.png" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">KRIK</span>
-                  <span class="card__meta">Event Organizer</span>
+                  <span class="job__identity">
+                    <span class="card__heading">KRIK</span>
+                    <span class="card__meta">Event Organizer</span>
+                  </span>
+                  <span class="job__excerpt">Led activities and helped organise annual camps for more than 1,000 participants.</span>
                 </span>
-                <span class="card__date">Jan 2023 – 2025</span>
+                <span class="job__tenure"><strong>2 years 7 months</strong><span class="card__date">Jan 2023 – Aug 2025</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">KRIK has a special place in my heart. In 2025 I celebrated ten years at their camps. I started out leading activities, then helped plan and run annual camps for more than 1,000 participants. It was rewarding, time-consuming work.</p>
@@ -287,10 +300,13 @@
               <summary class="job__summary">
                 <img class="card__logo" src="/assets/img/work/kg.png" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="job__info">
-                  <span class="card__heading">Kristelig Gymnasium</span>
-                  <span class="card__meta">Substitute Teacher</span>
+                  <span class="job__identity">
+                    <span class="card__heading">Kristelig Gymnasium</span>
+                    <span class="card__meta">Substitute Teacher</span>
+                  </span>
+                  <span class="job__excerpt">Taught mathematics, physics, biology and Python alongside my engineering studies.</span>
                 </span>
-                <span class="card__date">Sep 2021 – Jun 2024</span>
+                <span class="job__tenure"><strong>2 years 9 months</strong><span class="card__date">Sep 2021 – Jun 2024</span></span>
                 <span class="toggle-mark" aria-hidden="true"></span>
               </summary>
               <p class="card__text">I taught at KG for three years, and I really enjoyed coming back as an engineering student. It was fun to answer the "why" questions that nobody managed to explain to me when I took the same classes. I taught Math (R1, R2), Python, Physics (F1, F2), and Biology (B1, B2). It was a real joy to give “aha” moments to students who truly wanted to learn.</p>
@@ -408,7 +424,6 @@
     </main>
   </div>
 
-  <script defer src="/assets/js/site.js"></script>
   <script defer src="/assets/js/work-dashboard.js?v=20261209"></script>
 </body>
 </html>

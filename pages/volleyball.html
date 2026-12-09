@@ -1,178 +1,77 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Volleyball · Fredwall</title>
-
-  <link rel="stylesheet" href="/assets/css/home.css?v=20261208" />
-  <link rel="stylesheet" href="/assets/css/volleyball.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beach volleyball · Håvard Fredwall</title>
+  <meta name="description" content="Håvard Fredwall plays for Oslo Sandvolleyballklubb. Norwegian Tour results, tournament photographs and the goals he is training towards.">
+  <link rel="canonical" href="https://fredwalls.no/pages/volleyball.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Beach volleyball · Håvard Fredwall">
+  <meta property="og:description" content="Håvard Fredwall plays for Oslo Sandvolleyballklubb. Norwegian Tour results, tournament photographs and the goals he is training towards.">
+  <meta property="og:url" content="https://fredwalls.no/pages/volleyball.html">
+  <meta property="og:image" content="https://fredwalls.no/assets/img/volleyball/tour-court.webp">
+  <link rel="stylesheet" href="/assets/css/home.css?v=20261209-4">
+  <link rel="stylesheet" href="/assets/css/volleyball.css?v=20261209-4">
 </head>
-
-<body class="vb-page">
+<body class="paper athlete-page">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="/" aria-label="Fredwalls home"><img src="/assets/img/work/fredwalls.webp" alt="" width="108" height="25"></a>
       <div class="nav__links">
         <a href="/">Home</a>
-        <a href="/pages/work-education.html" data-also="/pages/projects.html">Engineering</a>
-        <a href="/pages/volleyball.html">Volleyball</a>
-        <a href="/#contact">Contact</a>
+        <a href="/pages/work-education.html">Engineering</a>
+        <a href="/pages/volleyball.html" class="active" aria-current="page">Volleyball</a>
+        <a href="/pages/content.html">Content</a>
+        <a href="/pages/contact.html">Contact</a>
       </div>
     </nav>
   </header>
-
-  <video class="vb-bg" autoplay muted loop playsinline preload="metadata" data-bg-video aria-hidden="true">
-    <source src="/assets/video/bg.mp4" type="video/mp4" />
-  </video>
-  <div class="vb-bgOverlay" aria-hidden="true"></div>
-
-  <main class="vb">
-    <section class="vb-hero">
-      <img class="vb-hero__silhouette" src="/assets/img/volleyball/silhouette.png" alt="" aria-hidden="true">
-
-      <div class="vb-hero__shell">
-        <div class="vb-hero__copy reveal">
-          <div class="vb-hero__badge">Oslo Sandvolleyballklubb</div>
-          <h1 class="vb-hero__title">Beach volleyball</h1>
-          <p class="vb-hero__kicker">
-            I’ve been playing beach volleyball for about <strong>five and a half years</strong>. I compete professionally on the Norwegian Tour.
-          </p>
-          <p class="vb-hero__summary">
-            Most weeks I fit training around my engineering job. The people I train with are often the same people you see in my videos.
-          </p>
-
-          <div class="vb-hero__stats" aria-label="Volleyball highlights">
-            <div class="vb-stat">
-              <div class="vb-stat__k">National ranking</div>
-              <div class="vb-stat__v">Top 20</div>
-            </div>
-            <div class="vb-stat">
-              <div class="vb-stat__k">World ranking</div>
-              <div class="vb-stat__v">Top 800</div>
-            </div>
-            <div class="vb-stat">
-              <div class="vb-stat__k">Norwegian Tour</div>
-              <div class="vb-stat__v">4 gold medals</div>
-            </div>
-            <div class="vb-stat">
-              <div class="vb-stat__k">Norwegian Championships (NM)</div>
-              <div class="vb-stat__v">5th place in three different years</div>
-            </div>
-          </div>
-
-          <div class="vb-hero__ctaRow">
-            <a class="vb-cta vb-cta--primary" href="#journey">My Journey</a>
-            <a class="vb-cta vb-cta--ghost" href="#highlights">Highlights</a>
-          </div>
-        </div>
-
-        <figure class="vb-hero__feature reveal">
-          <img
-            src="/assets/img/volleyball/hero.jpg"
-            alt="Håvard Fredwall competing in beach volleyball"
-            fetchpriority="high"
-            decoding="async"
-          />
-          <figcaption>Competing on the Norwegian Tour</figcaption>
-        </figure>
+  <main id="main" class="athlete shell">
+    <section class="match-hero" aria-labelledby="athlete-title">
+      <picture>
+        <source media="(max-width: 40rem)" srcset="/assets/img/volleyball/tour-court-small.webp">
+        <img src="/assets/img/volleyball/tour-court.webp" width="1440" height="960" alt="A rally at sunset on the Norwegian Tour, with a player rising to attack at the net" fetchpriority="high" loading="eager" decoding="async">
+      </picture>
+      <div class="match-hero__copy">
+        <p class="club-name">Oslo Sandvolleyballklubb</p>
+        <h1 id="athlete-title">Beach <br>volleyball</h1>
+        <p class="match-intro">I play professionally on the Norwegian Tour and fit training around my work as an electrical engineer.</p>
+        <a class="match-link" href="#highlights">Competition results <span aria-hidden="true">↓</span></a>
       </div>
-
-      <div class="vb-hero__fade" aria-hidden="true"></div>
     </section>
 
-    <section class="vb-wrap" id="journey">
-      <div class="vb-story">
-        <article class="vb-card vb-card--story reveal">
-          <div class="vb-card__eyebrow">My Journey</div>
-          <h2 class="vb-card__title">Starting late on the sand</h2>
+    <section class="match-results" id="highlights" aria-labelledby="results-title">
+      <h2 id="results-title">Competition highlights</h2>
+      <dl class="result-line">
+        <div><dt>Norwegian Tour gold medals</dt><dd>4</dd></div>
+        <div><dt>Fifth-place finishes at the Norwegian Championships</dt><dd>3</dd></div>
+        <div><dt>National ranking</dt><dd>Top 20</dd></div>
+        <div><dt>World ranking</dt><dd>Top 800<span>approx.</span></dd></div>
+      </dl>
+    </section>
 
-          <p class="vb-card__lead">
-            A lot of the players I face grew up playing beach volleyball. When we play each other, I get to see what those extra years look like up close. Catching up with them is a big part of what keeps me training.
-          </p>
-
-          <p>
-            I’ve won <strong>four gold medals on the Norwegian Tour</strong>. At the Norwegian Championships I’ve finished <strong>fifth in three different years</strong>. A podium there is still something I’d love to earn.
-          </p>
-
-          <div class="vb-highlights" id="highlights">
-            <div class="vb-highlights__title">Highlights</div>
-
-            <div class="vb-pillgrid">
-              <div class="vb-pill">
-                <div class="vb-pill__k">Norwegian Tour</div>
-                <div class="vb-pill__v">4 gold medals</div>
-              </div>
-
-              <div class="vb-pill">
-                <div class="vb-pill__k">Norwegian Championships (NM)</div>
-                <div class="vb-pill__v">3 × 5th place</div>
-              </div>
-
-              <div class="vb-pill">
-                <div class="vb-pill__k">National ranking</div>
-                <div class="vb-pill__v">Top 20 in Norway</div>
-              </div>
-
-              <div class="vb-pill">
-                <div class="vb-pill__k">World ranking</div>
-                <div class="vb-pill__v">Around Top 800</div>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <aside class="vb-aside" aria-label="Volleyball overview">
-          <figure class="vb-photo vb-photo--featured reveal">
-            <img
-              src="/assets/img/volleyball/side1.jpg"
-              alt="Håvard Fredwall during a beach volleyball match"
-              loading="lazy"
-              decoding="async"
-            />
-          </figure>
-
-          <div class="vb-miniCard vb-miniCard--accent reveal">
-            <div class="vb-miniCard__k">My goal</div>
-            <div class="vb-miniCard__v">I want to see how high I can play professionally while working full time as an engineer and making videos for Instagram and TikTok.</div>
-          </div>
-
-          <div class="vb-aside__split">
-            <div class="vb-block reveal">
-              <div class="vb-block__title">National Ambitions</div>
-              <ul class="vb-list">
-                <li>Win more Norwegian Tour events</li>
-                <li>Reach the podium at the Norwegian Championship</li>
-              </ul>
-            </div>
-
-            <div class="vb-block reveal">
-              <div class="vb-block__title">International Ambitions</div>
-              <ul class="vb-list">
-                <li>Qualify for more main draws</li>
-                <li>Reach a semifinal on the World Tour</li>
-              </ul>
-            </div>
-          </div>
-        </aside>
+    <section class="match-story" id="journey" aria-labelledby="journey-title">
+      <div class="match-story__copy">
+        <h2 id="journey-title">Starting late on the sand</h2>
+        <p>I’ve played beach volleyball for about five and a half years. A lot of my opponents grew up on the sand. When we play each other, I get to see those extra years of practice up close. Catching up with them keeps me training.</p>
+        <p>I want to see how far I can go professionally alongside a full-time job and the films I make with my teammates. At home I’m aiming for more Tour wins and a podium at the Norwegian Championships. Internationally, I want to qualify for more main draws and work towards a World Tour semifinal.</p>
       </div>
+      <figure class="match-story__photo">
+        <img src="/assets/img/volleyball/bodo.webp" width="730" height="475" alt="Håvard and his teammate after the Norwegian Tour event in Bodø" loading="lazy" decoding="async">
+        <figcaption>Norwegian Tour, Bodø</figcaption>
+      </figure>
+    </section>
 
-      <div class="vb-gallery" aria-label="Volleyball gallery">
-        <figure class="vb-photo reveal">
-          <img src="/assets/img/volleyball/side3.jpg" alt="Beach volleyball action photo" loading="lazy" decoding="async" />
-        </figure>
-
-        <figure class="vb-photo reveal">
-          <img src="/assets/img/volleyball/side4.jpg" alt="Beach volleyball tournament photo" loading="lazy" decoding="async" />
-        </figure>
-
-        <figure class="vb-photo reveal">
-          <img src="/assets/img/volleyball/side6.jpg" alt="Beach volleyball training photo" loading="lazy" decoding="async" />
-        </figure>
+    <section class="match-gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">On the court</h2>
+      <div>
+        <img src="/assets/img/home/vb-block.webp" width="536" height="520" alt="Two players contesting the ball above the net" loading="lazy" decoding="async">
+        <img src="/assets/img/home/vb-dig.webp" width="780" height="520" alt="Receiving the ball on the back court" loading="lazy" decoding="async">
+        <img src="/assets/img/home/vb-jump.webp" width="336" height="520" alt="Setting the ball in the air during outdoor training" loading="lazy" decoding="async">
       </div>
     </section>
   </main>
-
-  <script defer src="/assets/js/site.js"></script>
-  <script defer src="/assets/js/volleyball.js"></script>
 </body>
 </html>

@@ -3,35 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects · Fredwall</title>
+  <title>Engineering projects · Fredwalls</title>
 
   <!-- your global styles (nav, base typography, etc.) -->
-  <link rel="stylesheet" href="/assets/css/home.css?v=20261208" />
+  <link rel="stylesheet" href="/assets/css/home.css?v=20261209-4" />
   <!-- this page -->
-  <link rel="stylesheet" href="/assets/css/projects.css?v=20261208" />
+  <link rel="stylesheet" href="/assets/css/projects.css?v=20261209-4" />
 </head>
 
 <body class="projects">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="/" aria-label="Fredwalls home"><img src="/assets/img/work/fredwalls.webp" alt="" width="108" height="25"></a>
       <div class="nav__links">
         <a href="/">Home</a>
-        <a href="/pages/work-education.html" data-also="/pages/projects.html">Engineering</a>
+        <a href="/pages/work-education.html" class="active" aria-current="location">Engineering</a>
         <a href="/pages/volleyball.html">Volleyball</a>
-        <a href="/#contact">Contact</a>
+        <a href="/pages/content.html">Content</a>
+        <a href="/pages/contact.html">Contact</a>
       </div>
     </nav>
   </header>
 
-  <!-- Fullscreen video background -->
-  <video class="projects__bg" autoplay muted loop playsinline preload="metadata" data-bg-video>
-    <!-- IMPORTANT: adjust path if your bg.mp4 lives somewhere else -->
-    <source src="/assets/video/bg.mp4" type="video/mp4" />
-  </video>
-  <div class="projects__overlay" aria-hidden="true"></div>
-
-  <main class="projects__main">
-    <section class="projects__header reveal">
+  <main class="projects__main" id="main">
+    <section class="projects__header">
       <p class="projects__back"><a href="/pages/work-education.html">&larr; Engineering</a></p>
       <h1 class="projects__title">Projects</h1>
       <p class="projects__lead">
@@ -50,12 +46,12 @@
 
     <section class="projects__grid" aria-label="Project grid">
       <!-- NOTE: put images in /assets/img/projects/… or keep as-is (fallback gradient will show). -->
-      <article class="pr-card reveal" id="fph462" data-tags="mech military"
+      <article class="pr-card" id="fph462" data-tags="mech military"
         data-title="System development and 3D modeling of the FPH462 at Voltina"
         data-subtitle="3D System model"
         data-body="3D model of the complete FPH-462 military system and assembly. The enclosure was designed in Fusion 360 and manufactured in aluminium. The design is built to resist wear and tear and to meet relevant military standards for durability and robustness."
         data-img="/assets/img/projects/winter_box.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/winter_box.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-fph462.webp" width="640" height="427" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
          
@@ -71,12 +67,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="mech military"
+      <article class="pr-card" data-tags="mech military"
         data-title="ARC142 system 3D model"
         data-subtitle="3D model"
         data-body="3D model of the complete system for the Adaptable Reprogrammable Cable 142 designed for the military to cut down on the amount of leads needed on a solider mission. The design includes a shielded housing with protective strain relief."
         data-img="/assets/img/projects/smartcable.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/smartcable.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/smartcable.webp" width="600" height="378" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Voltina</div>
@@ -89,12 +85,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" id="arc142-pcb" data-tags="mech military"
+      <article class="pr-card" id="arc142-pcb" data-tags="mech military"
         data-title="ARC142 PCB design"
         data-subtitle="PCB design"
         data-body="PCB design for the Adaptable Reprogrammable Cable 142. The design is optimized for minimum size while still delivering strong performance. Built around a BGA STM32 MCU and communicating over RS485 and half-duplex UART."
         data-img="/assets/img/projects/smartcable_pcb.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/smartcable_pcb.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-pcb.webp" width="640" height="639" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Voltina</div>
@@ -107,12 +103,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="mech military code"
+      <article class="pr-card" data-tags="mech military code"
         data-title="ARC142 firmware in embedded C"
         data-subtitle="Firmware development"
         data-body="Firmware development for the Adaptable Reprogrammable Cable 142. This includes programming both the receiving unit (FPH462) and the ARC142 itself. The ARC142 communicates over UART and RS485 and can be reprogrammed via a serial link."
         data-img="/assets/img/projects/smartcable_code.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/smartcable_code.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/smartcable_code.webp" width="320" height="379" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Voltina</div>
@@ -125,12 +121,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" id="painsensor" data-tags="hardware biomed"
+      <article class="pr-card" id="painsensor" data-tags="hardware biomed"
         data-title="PainSensor (MedStorm)"
         data-subtitle="Conductivity & awareness/pain indices"
         data-body="At MedStorm, I designed four devices. Two of them reached the market before I changed jobs. I designed two PainSensors, a test device, and a connectivity box currently used in hospitals. I designed the PCBs and the casings for all of the products."
         data-img="/assets/img/projects/painsensor.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/painsensor.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-painsensor.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker"> MedStorm</div>
@@ -143,12 +139,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" id="smartwatch" data-tags="hardware"
+      <article class="pr-card" id="smartwatch" data-tags="hardware"
         data-title="Smartwatch (prototype)"
         data-subtitle="Embedded systems (early-stage)"
         data-body="I built a smartwatch prototype as a hobby project. While it was never packaged into a final wearable enclosure, both the hardware and firmware worked as intended. If I were to rebuild it, I would choose a more efficient MCU and a custom battery to make it more practical."
         data-img="/assets/img/projects/smartwatch.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/smartwatch.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-smartwatch.webp" width="640" height="564" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Embedded</div>
@@ -161,12 +157,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" id="trimaran" data-tags="hardware mech"
+      <article class="pr-card" id="trimaran" data-tags="hardware mech"
         data-title="Bachelor Project (Autonomous Trimaran)"
         data-subtitle="Energy-harvesting, self-sustaining ocean platform"
         data-body="In cooperation with Kongsberg, our team built a 3×3×3 meter trimaran for maritime surveying using Kongsberg’s WBAT as the sonar system. The trimaran was autonomous and self-sustaining, harvesting energy from wave motion. The boat is 3D printed and the system is fully custom. In a team of four, I was co-team lead and responsible for 3D modeling, the energy-harvesting system, and PCB design for the power electronics."
         data-img="/assets/img/projects/trimaran.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/trimaran.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-trimaran.webp" width="640" height="595" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">System</div>
@@ -179,12 +175,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="mech military code"
+      <article class="pr-card" data-tags="mech military code"
         data-title="Embedded software development for FPH462"
         data-subtitle="Firmware development"
         data-body="Firmware development for the FPH462. Solely responsible for the full firmware and software stack for the Field Power Hub. The system includes a display and supports common military communication protocols such as SMBus, RS485, UART, USB, and CAN. The FPH is also connected to a web server for remote monitoring and control."
         data-img="/assets/img/projects/embedded_c_fph.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/embedded_c_fph.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/embedded_c_fph.webp" width="600" height="501" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Voltina</div>
@@ -197,12 +193,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" id="energy-harvesting" data-tags="hardware"
+      <article class="pr-card" id="energy-harvesting" data-tags="hardware"
         data-title="Energy harvesting circuit"
         data-subtitle="Wave energy conversion unit"
         data-body="Energy-harvesting circuit for a wave energy conversion unit, including rectification, power management, regulation, and system interfacing."
         data-img="/assets/img/projects/energyharvesting.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/energyharvesting.png')"></div>
+        <img class="pr-card__img" src="/assets/img/home/p-energy.webp" width="640" height="469" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Electronics · Power</div>
@@ -215,12 +211,12 @@
         </div>
       </article>
 
- <article class="pr-card reveal" data-tags="hardware "
+ <article class="pr-card" data-tags="hardware "
         data-title="Analog CMOS Temperatur circuit"
         data-subtitle="Impedance matching + filtering + temperature independence"
         data-body="I designed an analog CMOS temperature sensor, including the op-amps, temperature-independent biasing circuitry, digital logic, and layout for a compact tapeout."
         data-img="/assets/img/projects/temp_sens.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/temp_sens.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/temp_sens.webp" width="600" height="290" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Analog CMOS</div>
@@ -233,12 +229,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="hardware "
+      <article class="pr-card" data-tags="hardware "
         data-title="Analog CMOS PPG circuit"
         data-subtitle="Impedance matching + filtering"
         data-body="I designed a PPG and oxygen-level sensing circuit from scratch in analog CMOS. I had built PPG sensors before using discrete op-amps and supporting circuitry, but this time the op-amps, transconductance amplifiers, and filters were all designed from the transistor level."
         data-img="/assets/img/projects/cmos_ppg.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/cmos_ppg.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/cmos_ppg.webp" width="600" height="264" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Analog CMOS</div>
@@ -251,12 +247,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="code  mech"
+      <article class="pr-card" data-tags="code  mech"
         data-title="API Vulcaza (internship)"
         data-subtitle="Python API for parametric Blender models"
         data-body="Developed a Python API that enables customers to customize 3D models in Blender via a web UI (sliders/inputs for geometry and text). The model updates dynamically and exports STL for 3D printing."
         data-img="/assets/img/projects/vulkaza.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/vulkaza.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/vulkaza.png" width="279" height="144" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Software · Automation</div>
@@ -269,12 +265,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="hardware biomed"
+      <article class="pr-card" data-tags="hardware biomed"
         data-title="EMG & PPG circuits"
         data-subtitle="Bio-signal acquisition + filtering"
         data-body="Designed EMG and PPG measurement circuits. EMG: acquisition and filtering for muscle activity with noise reduction, used to control a robotic arm. PPG: heart rate and blood-flow measurement via light absorption using LEDs and photodetectors."
         data-img="/assets/img/projects/emg.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/emg.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/emg.webp" width="600" height="779" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Robotarm controlled by muscle contractions</div>
@@ -287,12 +283,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="Code"
+      <article class="pr-card" data-tags="Code"
         data-title="Personal website"
         data-subtitle="This site"
         data-body="Developed the personal website you’re browsing now. This was coded in HTML, CSS, and JavaScript for the most part."
         data-img="/assets/img/projects/web_design.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/web_design.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/web_design.webp" width="600" height="361" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Web · Frontend</div>
@@ -305,12 +301,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="biomed hardware"
+      <article class="pr-card" data-tags="biomed hardware"
         data-title="Biomedical pneumatic sensory board"
         data-subtitle="Balance study · pressure/oxygen measurement"
         data-body="Pneumatic measurement platform for balance studies. Uses controlled tilting and shifting under load to measure oxygen levels in the foot. Developed together with a fellow student and Gaitline, Norway's largest shoe manufacturer."
         data-img="/assets/img/projects/gaitline.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/gaitline.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/gaitline.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Gaitline</div>
@@ -323,12 +319,12 @@
         </div>
       </article>
 
-      <article class="pr-card reveal" data-tags="mech hardware"
+      <article class="pr-card" data-tags="mech hardware"
         data-title="Electric guitars (x3)"
         data-subtitle="Built from scratch"
         data-body="Built three electric guitars from scratch—selecting, soldering shaping, and integrating all components by hand to explore both the mechanical and electrical aspects of instrument design."
         data-img="/assets/img/projects/gitars.png">
-        <div class="pr-card__img" style="--img:url('/assets/img/projects/gitars.png')"></div>
+        <img class="pr-card__img" src="/assets/img/projects/thumbs/gitars.webp" width="600" height="268" alt="" loading="lazy" decoding="async">
         <div class="pr-card__shade" aria-hidden="true"></div>
         <div class="pr-card__content">
           <div class="pr-card__kicker">Build</div>
@@ -342,7 +338,7 @@
       </article>
     </section>
 
-    <footer class="projects__footer reveal">
+    <footer class="projects__footer">
       <!-- <div class="projects__footnote">
         Do you want to know more or have more pictures? Follow the link to the portfolio doc!
       </div> -->
@@ -365,7 +361,6 @@
     </div>
   </div>
 
-  <script defer src="/assets/js/site.js"></script>
   <script defer src="/assets/js/projects.js"></script>
 </body>
 </html>

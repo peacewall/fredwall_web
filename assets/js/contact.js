@@ -1,33 +1,29 @@
 const form = document.getElementById("contactForm");
-const statusEl = document.getElementById("status");
-const replyToField = document.getElementById("replyToField");
+const statusEl = document.getElementById("contactStatus");
+const submitButton = form.querySelector('button[type="submit"]');
 
-if (form) {
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    statusEl.textContent = "Sending...";
-    const formData = new FormData(form);
-
-    // Ensure Reply-To is the user's email (Formspree uses it on paid plans; still useful metadata)
-    const email = formData.get("email");
-    if (replyToField && email) replyToField.value = String(email);
-
-    try {
-      const res = await fetch(form.action, {
-        method: "POST",
-        body: formData,
-        headers: { "Accept": "application/json" }
-      });
-
-      if (res.ok) {
-        form.reset();
-        statusEl.textContent = "Message sent. I’ll get back to you soon.";
-      } else {
-        statusEl.textContent = "Something went wrong. Please try again, or email me directly.";
-      }
-    } catch {
-      statusEl.textContent = "Network error. Please try again, or email me directly.";
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (submitButton.disabled) return;
+  submitButton.disabled = true;
+  form.setAttribute("aria-busy", "true");
+  statusEl.textContent = "Sending…";
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    });
+    if (response.ok) {
+      form.reset();
+      statusEl.textContent = "Message sent. I’ll get back to you soon.";
+    } else {
+      statusEl.textContent = "Your message couldn’t be sent. Please try again or email h@fredwalls.no.";
     }
-  });
-}
+  } catch {
+    statusEl.textContent = "Connection interrupted. Please try again or email h@fredwalls.no.";
+  } finally {
+    submitButton.disabled = false;
+    form.removeAttribute("aria-busy");
+  }
+});

@@ -24,40 +24,8 @@ body.projects{
   color: var(--fg);
 }
 
-/* Fullscreen background video */
-.projects__bg{
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  object-fit: cover;
-  object-position: 50% 50%;
-  z-index: 0;
-  filter: saturate(1.05) contrast(1.05);
-}
-
-/* Dark overlay */
-.projects__overlay{
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background:
-    /* If you want subtle color glows, enable vars above and keep these:
-    radial-gradient(900px 650px at 18% 25%, var(--sun1), transparent 60%),
-    radial-gradient(950px 700px at 82% 35%, var(--sun2), transparent 62%),
-    radial-gradient(900px 650px at 55% 85%, var(--sun3), transparent 65%), */
-    linear-gradient(180deg, rgba(11,12,16,.55), rgba(11,12,16,.88));
-}
-
-/* Nav over video */
-body.projects .nav-wrap{
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: linear-gradient(to bottom, rgba(11,12,16,.88), rgba(11,12,16,.35));
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255,255,255,.06);
+body.projects{
+  background: linear-gradient(180deg,rgba(11,12,16,.7),var(--bg) 32rem), url("/assets/img/home/bg-poster.jpg") top center / 100% auto no-repeat, var(--bg);
 }
 
 /* Main layout */
@@ -145,7 +113,6 @@ body.projects .nav-wrap{
   background: rgba(255,255,255,.04);
   box-shadow: var(--shadow);
   cursor: pointer;
-  transform: translateZ(0);
   transition: transform .22s ease, border-color .22s ease, filter .22s ease;
 
   /* NEW: fixed image height + auto text height */
@@ -158,20 +125,10 @@ body.projects .nav-wrap{
 }
 
 /* Top image area */
+.pr-card[hidden]{ display: none; }
 .pr-card__img{
-  position: relative;              /* no longer absolute */
-  inset: auto;
-  grid-row: 1;
-  grid-column: 1;
-
-  background:
-    radial-gradient(650px 420px at 30% 25%, rgba(255,255,255,.10), transparent 60%),
-    linear-gradient(135deg, rgba(255,122,24,.18), rgba(167,82,255,.14)),
-    var(--bg);
-  background-image: var(--img);
-  background-size: cover;
-  background-position: center;
-  filter: saturate(1.02) contrast(1.02);
+  grid-row: 1; grid-column: 1; display: block; width: 100%; height: 100%;
+  object-fit: cover; background: var(--bg);
 }
 
 /* Shade only over the IMAGE (helps with contrast if image is bright) */
@@ -220,7 +177,6 @@ body.projects .nav-wrap{
   /* real readable panel */
   background:
     linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.38));
-  backdrop-filter: blur(10px);
   border-top: 1px solid rgba(255,255,255,.08);
 }
 
@@ -280,17 +236,6 @@ body.projects .nav-wrap{
   }
 }
 
-/* Reveal animations */
-.reveal{
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity .6s ease, transform .6s ease;
-}
-.reveal.is-visible{
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* Modal */
 .pr-modal{
   position: fixed;
@@ -306,7 +251,6 @@ body.projects .nav-wrap{
   position:absolute;
   inset:0;
   background: rgba(0,0,0,.62);
-  backdrop-filter: blur(6px);
 }
 
 .pr-modal__panel{
@@ -318,7 +262,7 @@ body.projects .nav-wrap{
   border: 1px solid rgba(255,255,255,.10);
   background: rgba(255,255,255,.06);
   box-shadow: 0 26px 110px rgba(0,0,0,.65);
-  backdrop-filter: blur(14px);
+  background-color: #1a1b20;
 }
 
 .pr-modal__close{
@@ -387,7 +331,6 @@ body.projects .nav-wrap{
 /* Motion accessibility */
 @media (prefers-reduced-motion: reduce){
   .pr-card,
-  .reveal,
   .chip{
     transition: none !important;
   }
